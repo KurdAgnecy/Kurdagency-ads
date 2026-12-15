@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>بۆ داواکردن پەیوەندی بکە</title>
+
+    <!-- Google Font for Clean Kurdish Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- TikTok Pixel Code Start -->
+    <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+    var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+    ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+      ttq.load('DC7D4QBC77U703IH111G');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+    <!-- TikTok Pixel Code End -->
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            min-height: 100%;
+            width: 100%;
+            overflow-x: hidden;
+            background-color: #09080c;
+        }
+
+        body {
+            font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+            color: #f4f4f6;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            padding: 28px 18px 16px;
+            position: relative;
+            background:
+                radial-gradient(ellipse 80% 45% at 50% 0%, rgba(245, 158, 11, 0.14), transparent 70%),
+                radial-gradient(circle at 85% 75%, rgba(34, 197, 94, 0.08), transparent 50%),
+                #09080c;
+        }
+
+        /* Soft decorative top arc */
+        .ambient-glow {
+            position: fixed;
+            top: -120px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 460px;
+            height: 240px;
+            background: radial-gradient(circle, rgba(251, 191, 36, 0.16) 0%, transparent 70%);
+            filter: blur(36px);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .center-stage {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 390px;
+            margin: auto 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            animation: revealCard 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        @keyframes revealCard {
+            from {
+                opacity: 0;
+                transform: translateY(14px) scale(0.985);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Top Heading */
+        .top-header {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .accent-bar {
+            width: 42px;
+            height: 4px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, #f59e0b, #fde68a);
+        }
+
+        .top-title {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: -0.2px;
+            line-height: 1.4;
+        }
+
+        /* Main Surface Card */
+        .offer-panel {
+            width: 100%;
+            background: rgba(20, 19, 26, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            box-shadow:
+                0 24px 60px rgba(0, 0, 0, 0.65),
+                inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 26px;
+            padding: 26px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .wa-emblem {
+            width: 72px;
+            height: 72px;
+            border-radius: 22px;
+            background: linear-gradient(145deg, rgba(34, 197, 94, 0.18), rgba(21, 128, 61, 0.08));
+            border: 1px solid rgba(74, 222, 128, 0.28);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 28px rgba(34, 197, 94, 0.14);
+        }
+
+        .wa-emblem svg {
+            width: 38px;
+            height: 38px;
+            fill: #4ade80;
+        }
+
+        .panel-hint {
+            font-size: 0.92rem;
+            color: #a1a1aa;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        /* WhatsApp CTA Button */
+        .wa-cta-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 16px 20px;
+            border-radius: 18px;
+            text-decoration: none;
+            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+            color: #05160b;
+            font-weight: 800;
+            font-size: 1.05rem;
+            box-shadow:
+                0 12px 28px rgba(34, 197, 94, 0.28),
+                inset 0 1px 0 rgba(255, 255, 255, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+        }
+
+        .wa-cta-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.05);
+            box-shadow: 0 16px 34px rgba(34, 197, 94, 0.38);
+        }
+
+        .wa-cta-btn:active {
+            transform: scale(0.98);
+        }
+
+        .wa-cta-btn svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        /* Subtle Bottom Credit */
+        .subtle-sponsor {
+            position: relative;
+            z-index: 1;
+            margin-top: 24px;
+            font-size: 0.65rem;
+            font-weight: 400;
+            color: rgba(161, 161, 170, 0.38);
+            text-align: center;
+            letter-spacing: 0.2px;
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient-glow"></div>
+
+    <main class="center-stage">
+        <header class="top-header">
+            <span class="accent-bar"></span>
+            <h1 class="top-title">بۆ داواکردن پەیوەندی بکە</h1>
+        </header>
+
+        <section class="offer-panel" aria-label="پەیوەندی وەتسئەپ">
+            <div class="wa-emblem" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m4.75 11.5c-.26-.13-1.53-.76-1.77-.85-.23-.09-.4-.13-.57.13-.17.27-.66.85-.81 1.02-.15.17-.3.19-.56.06-.26-.13-1.1-.4-2.1-1.29-.77-.69-1.3-1.53-1.45-1.79-.15-.26-.02-.4.11-.53.12-.11.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.5-.41-.43-.57-.44h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.21.88 2.39 1 2.56.12.17 1.73 2.64 4.19 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.47-.07 1.53-.63 1.74-1.23.21-.6.21-1.12.15-1.23-.06-.11-.22-.17-.48-.3Z"/>
+                </svg>
+            </div>
+
+            <p class="panel-hint">بۆ تۆمارکردنی داواکاری و وەرگرتنی زانیاری خێرا ڕاستەوخۆ نامە بنێرە.</p>
+
+            <a href="https://wa.me/9647706075151" class="wa-cta-btn" target="_blank" rel="noopener" onclick="ttq.track('Contact');">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.81 9.81 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m4.75 11.5c-.26-.13-1.53-.76-1.77-.85-.23-.09-.4-.13-.57.13-.17.27-.66.85-.81 1.02-.15.17-.3.19-.56.06-.26-.13-1.1-.4-2.1-1.29-.77-.69-1.3-1.53-1.45-1.79-.15-.26-.02-.4.11-.53.12-.11.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.57-1.37-.78-1.88-.2-.5-.41-.43-.57-.44h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07 0 1.21.88 2.39 1 2.56.12.17 1.73 2.64 4.19 3.7.59.25 1.05.4 1.41.51.59.19 1.13.16 1.56.1.47-.07 1.53-.63 1.74-1.23.21-.6.21-1.12.15-1.23-.06-.11-.22-.17-.48-.3Z"/>
+                </svg>
+                <span>پەیوەندی بکە لە ڕێگەی وەتسئەپ</span>
+            </a>
+        </section>
+    </main>
+
+    <footer class="subtle-sponsor">سپۆنسەر کراوە لە لایەن کورد ئەجێنسی</footer>
+</body>
+</html>
